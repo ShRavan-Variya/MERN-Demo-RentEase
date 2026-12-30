@@ -7,7 +7,7 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 
-const uri = "mongodb+srv://shravanvariya:RentEaseDbAccess@rentease.yfczobv.mongodb.net/"
+const uri = process.env.MONGODB_URI || 'mongodb://localhost:27017/RentEaseDB'; // set MONGODB_URI to your Atlas connection string
 // const uri = 'mongodb://localhost:27017/RentEaseDB';
 
 //MongoDB connection
